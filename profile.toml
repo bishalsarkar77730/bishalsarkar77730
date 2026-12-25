@@ -1,0 +1,85 @@
+# ─────────────────────────────────────────────────────────────
+#  EDIT THIS FILE to change your GitHub profile.
+#  Save (commit) it, wait about a minute, and refresh your profile.
+#
+#  - Keep the "quotes" around text.
+#  - Use plain English letters, numbers and symbols. No emoji.
+#  - Lines starting with # are notes and are ignored.
+# ─────────────────────────────────────────────────────────────
+
+name    = "Bishal Sarkar"
+crossed = ["frontend", "backend"]    # crossed-out words, up to 2
+circled = "both"                     # the circled word
+
+[colors.dark]                        # GitHub dark mode
+ink    = "#e8e3d8"                   # pen
+soft   = "#9a968c"                   # light pencil
+marker = "#ff9142"                   # the highlight colour
+
+[colors.light]                       # GitHub light mode
+ink    = "#22262b"
+soft   = "#6d7076"
+marker = "#f07a1f"
+
+
+# ── THE DESK ─────────────────────────────────────────────────
+#  note = the handwriting. Each "text" is one line.
+#  Keep lines short (about 20 letters). Longer ones get smaller writing.
+#  show = false hides that drawing.
+
+[desk.wall_paper]
+show = true
+note = ["turns phone calls into notes,", "on our own machine"]
+
+[desk.search_page]
+show = true
+note = ["finds why rivals", "rank higher, fixes it", "after a yes"]
+page = ["1. them", "2. them", "3. us?"]
+
+[desk.package]
+show = true
+note = ["checks every", "push and package"]
+
+[desk.telephone]
+show = true
+note = ["picks up many", "calls at once"]
+
+[desk.laptop]
+show = true
+note = ["watches 40+ cameras", "for falls and fights"]
+
+[desk.jar]
+show = true
+note = ["runs ads, stops", "at this line"]
+
+[desk.folders]
+show = true
+note = ["30,000+ patient records"]
+
+[desk.plant]
+show = true
+note = ["my app"]
+
+[desk.under_the_desk]
+show = true
+note = ["desk not to scale"]
+
+
+# ── THE BOOKSHELF ────────────────────────────────────────────
+#  Add, remove or reorder books. Books get thinner if a shelf is full.
+#  Put * before a name to colour it with the marker.
+#  "cup" puts a cup of chai on the shelf.
+
+[shelf]
+top    = ["*TypeScript", "Rust", "Node.js", "NestJS", "React", "Next.js", "Kafka", "MongoDB", "*PostgreSQL", "MySQL", "Redis", "Python"]
+bottom = ["*MCP", "Ollama", "Qwen", "Gemini", "PyTorch", "*YOLO", "OpenCV", "TensorRT", "cup", "AWS", "Docker", "Nginx", "*Linux", "Grafana"]
+leaning_book = "Git"                 # "" for none
+cat = true
+
+
+# ── THE CHART ────────────────────────────────────────────────
+#  The numbers come from GitHub and refresh every hour.
+
+[chart]
+title = "my GitHub, by month"
+github_user = "bishalsarkar77730"
