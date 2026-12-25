@@ -3,7 +3,7 @@
   <img src="./assets/desk-day.svg" width="100%" alt="Hand-drawn sketch of Bishal Sarkar's desk, full-stack developer. On it: a package with a padlock (checks every push and package), a telephone (picks up many calls at once), a laptop showing 40+ cameras, a jar that stops ad spend at a line, folders for 30,000+ patient records and a plant for his own app. On the wall: phone calls turned into notes, and a search page being inspected.">
 </picture>
 
-I'm a full-stack developer in Kolkata. Most of this desk is work I do for Jagruti Rehab Center, and the [staff app](https://play.google.com/store/apps/details?id=org.jagrutirehab.app) is on Google Play. The plant is [TaskPulse](https://apps.microsoft.com/detail/9PLSDDJMB8LC), a free Windows app I make on my own time.
+I'm a full-stack developer in Kolkata with 4+ years of building products and keeping them running in production. Everything on this desk is something I've built: healthcare platforms, AI agents, voice calling agents, live camera systems with vision AI, and the security around them, including a self-healing firewall that watches for unusual user behaviour and reacts on its own. The plant is [TaskPulse](https://apps.microsoft.com/detail/9PLSDDJMB8LC), a free Windows app I make on my own time.
 
 <br>
 
